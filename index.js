@@ -1008,3 +1008,15 @@ const retry = async (fn, attempts = 3, delay = 500) => {
 
 
 const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
+
+
+const memoize = (fn) => {
+  const cache = new Map();
+  return (...args) => {
+    const key = JSON.stringify(args);
+    if (cache.has(key)) return cache.get(key);
+    const result = fn(...args);
+    cache.set(key, result);
+    return result;
+  };
+};
