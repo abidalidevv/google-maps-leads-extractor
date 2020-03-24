@@ -1083,3 +1083,6 @@ const retry = async (fn, attempts = 3, delay = 500) => {
 
 const getNestedValue = (obj, path, fallback = undefined) =>
   path.split('.').reduce((acc, key) => acc?.[key], obj) ?? fallback;
+
+
+const flatten = (arr, depth = 1) => arr.flat(depth);
