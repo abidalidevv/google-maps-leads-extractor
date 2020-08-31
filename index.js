@@ -1112,3 +1112,6 @@ const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
 
 
 const unique = (arr) => [...new Set(arr)];
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
