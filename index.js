@@ -1135,3 +1135,6 @@ const groupBy = (arr, key) =>
     (acc[k] = acc[k] || []).push(item);
     return acc;
   }, {});
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
