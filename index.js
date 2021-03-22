@@ -1162,3 +1162,6 @@ const setNestedValue = (obj, path, value) => {
   target[last] = value;
   return obj;
 };
+
+
+const flatten = (arr, depth = 1) => arr.flat(depth);
