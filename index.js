@@ -1165,3 +1165,6 @@ const setNestedValue = (obj, path, value) => {
 
 
 const flatten = (arr, depth = 1) => arr.flat(depth);
+
+
+const unique = (arr) => [...new Set(arr)];
