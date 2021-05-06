@@ -1171,3 +1171,7 @@ const unique = (arr) => [...new Set(arr)];
 
 
 const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
+
+
+const queryParams = (params) =>
+  '?' + new URLSearchParams(params).toString();
