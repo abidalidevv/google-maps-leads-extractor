@@ -1175,3 +1175,6 @@ const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
 
 const queryParams = (params) =>
   '?' + new URLSearchParams(params).toString();
+
+
+const pipe = (...fns) => (value) => fns.reduce((v, fn) => fn(v), value);
