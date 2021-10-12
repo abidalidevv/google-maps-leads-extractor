@@ -1255,3 +1255,7 @@ const retry = async (fn, attempts = 3, delay = 500) => {
     }
   }
 };
+
+
+const isValidEmail = (email) =>
+  /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
