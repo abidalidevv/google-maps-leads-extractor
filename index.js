@@ -1301,3 +1301,6 @@ const range = (start, end, step = 1) => {
 
 
 const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
+
+
+const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
