@@ -1307,3 +1307,7 @@ const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
 
 
 const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
+
+
+const isValidEmail = (email) =>
+  /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
