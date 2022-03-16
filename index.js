@@ -1311,3 +1311,7 @@ const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
 
 const isValidEmail = (email) =>
   /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+
+const omit = (obj, keys) =>
+  Object.fromEntries(Object.entries(obj).filter(([k]) => !keys.includes(k)));
