@@ -1331,3 +1331,6 @@ const debounce = (fn, delay) => {
     timer = setTimeout(() => fn(...args), delay);
   };
 };
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
