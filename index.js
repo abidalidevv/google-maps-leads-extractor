@@ -1425,3 +1425,7 @@ const formatDate = (date, locale = 'en-US', options = {}) =>
 
 
 const unique = (arr) => [...new Set(arr)];
+
+
+const parseQueryString = (search = window.location.search) =>
+  Object.fromEntries(new URLSearchParams(search));
