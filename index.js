@@ -1513,3 +1513,6 @@ const debounce = (fn, delay) => {
     timer = setTimeout(() => fn(...args), delay);
   };
 };
+
+
+const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
