@@ -1526,3 +1526,6 @@ const flatten = (arr, depth = 1) => arr.flat(depth);
 
 const scrollToTop = (smooth = true) =>
   window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+
+
+const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
