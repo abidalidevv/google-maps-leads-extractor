@@ -1765,3 +1765,6 @@ const isValidEmail = (email) =>
 
 const getNestedValue = (obj, path, fallback = undefined) =>
   path.split('.').reduce((acc, key) => acc?.[key], obj) ?? fallback;
+
+
+const flatten = (arr, depth = 1) => arr.flat(depth);
