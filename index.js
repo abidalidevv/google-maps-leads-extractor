@@ -1799,3 +1799,7 @@ const chunk = (arr, size) =>
 
 
 const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
+
+
+const isValidEmail = (email) =>
+  /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
