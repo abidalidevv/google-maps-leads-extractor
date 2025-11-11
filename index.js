@@ -1853,3 +1853,6 @@ const memoize = (fn) => {
     return result;
   };
 };
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
